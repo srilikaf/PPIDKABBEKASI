@@ -275,7 +275,7 @@
         </button>
 
         <nav class="flex min-w-0 items-center gap-2 text-sm" aria-label="Breadcrumb">
-            <span class="hidden text-slate-400 sm:inline">Admin</span>
+            <span class="hidden text-slate-400 sm:inline">Adminn</span>
             <span class="hidden text-slate-300 sm:inline">/</span>
             <span class="truncate font-medium text-slate-700">@yield('page-title', 'Dashboard')</span>
         </nav>
